@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .primary-btn {
+  }
+}
+
+@layer utilities {
+  h1 {
+  }
+
+  .header  {
+  }
+}
