@@ -5,6 +5,8 @@ module.exports = {
     colors: {
       sun: "#E3A924",
       forest: "#3F441E",
+      stone: "#140F08",
+      snow: "#F7F7DF",
     },
     extend: {},
     screens: {},
