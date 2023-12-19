@@ -8,6 +8,9 @@ module.exports = {
       stone: "#140F08",
       snow: "#F7F7DF",
     },
+    fontFamily: {
+      sans: ["inter"],
+    },
     extend: {},
     screens: {},
   },
