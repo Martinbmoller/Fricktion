@@ -9,6 +9,10 @@
 
 @layer utilities {
   h1 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 185px;
+    line-height: normal;
+    font-weight: 900;
   }
 
   .header  {
