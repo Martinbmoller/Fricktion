@@ -1798,6 +1798,10 @@ video {
   background-color: rgb(247 247 223 / 0.05);
 }
 
+.bg-stone\/5 {
+  background-color: rgb(20 15 8 / 0.05);
+}
+
 .decoration-slice {
   -webkit-box-decoration-break: slice;
           box-decoration-break: slice;
