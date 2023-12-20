@@ -1310,6 +1310,10 @@ video {
   gap: 4rem;
 }
 
+.gap-4 {
+  gap: 1rem;
+}
+
 .space-x-2 > :not([hidden]) ~ :not([hidden]) {
   --tw-space-x-reverse: 0;
   margin-right: calc(0.5rem * var(--tw-space-x-reverse));
@@ -2072,6 +2076,10 @@ video {
   color: rgb(20 15 8 / var(--tw-text-opacity));
 }
 
+.text-stone\/70 {
+  color: rgb(20 15 8 / 0.7);
+}
+
 .underline {
   text-decoration-line: underline;
 }
@@ -2390,6 +2398,10 @@ video {
 }
 
 h1 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 185px;
+  line-height: normal;
+  font-weight: 900;
 }
 
  {
