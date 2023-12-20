@@ -627,6 +627,10 @@ video {
   grid-column: span 3 / span 3;
 }
 
+.col-span-2 {
+  grid-column: span 2 / span 2;
+}
+
 .col-start-1 {
   grid-column-start: 1;
 }
@@ -635,8 +639,16 @@ video {
   grid-column-start: 2;
 }
 
+.col-end-1 {
+  grid-column-end: 1;
+}
+
 .col-end-2 {
   grid-column-end: 2;
+}
+
+.col-end-4 {
+  grid-column-end: 4;
 }
 
 .float-right {
@@ -1872,6 +1884,11 @@ video {
   padding: 4rem;
 }
 
+.px-16 {
+  padding-left: 4rem;
+  padding-right: 4rem;
+}
+
 .px-5 {
   padding-left: 1.25rem;
   padding-right: 1.25rem;
@@ -1882,8 +1899,31 @@ video {
   padding-bottom: 0.75rem;
 }
 
+.py-16 {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.py-60 {
+  padding-top: 15rem;
+  padding-bottom: 15rem;
+}
+
+.py-48 {
+  padding-top: 12rem;
+  padding-bottom: 12rem;
+}
+
+.pb-6 {
+  padding-bottom: 1.5rem;
+}
+
 .pt-0 {
   padding-top: 0px;
+}
+
+.pt-24 {
+  padding-top: 6rem;
 }
 
 .text-left {
@@ -1949,6 +1989,11 @@ video {
 .text-3xl {
   font-size: 1.875rem;
   line-height: 2.25rem;
+}
+
+.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem;
 }
 
 .font-bold {
@@ -2379,6 +2424,34 @@ h1 {
 .header  {
 }
 
+.hover\:box-border:hover {
+  box-sizing: border-box;
+}
+
+.hover\:border-spacing-2:hover {
+  --tw-border-spacing-x: 0.5rem;
+  --tw-border-spacing-y: 0.5rem;
+  border-spacing: var(--tw-border-spacing-x) var(--tw-border-spacing-y);
+}
+
+.hover\:border:hover {
+  border-width: 1px;
+}
+
+.hover\:border-4:hover {
+  border-width: 4px;
+}
+
+.hover\:border-sun:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(227 169 36 / var(--tw-border-opacity));
+}
+
+.hover\:border-t-sun:hover {
+  --tw-border-opacity: 1;
+  border-top-color: rgb(227 169 36 / var(--tw-border-opacity));
+}
+
 .hover\:bg-stone:hover {
   --tw-bg-opacity: 1;
   background-color: rgb(20 15 8 / var(--tw-bg-opacity));
@@ -2391,6 +2464,14 @@ h1 {
 .hover\:text-snow:hover {
   --tw-text-opacity: 1;
   color: rgb(247 247 223 / var(--tw-text-opacity));
+}
+
+.hover\:outline-4:hover {
+  outline-width: 4px;
+}
+
+.hover\:outline-sun:hover {
+  outline-color: #E3A924;
 }
 
 .before\:hover\:text-center:hover::before {
