@@ -9,7 +9,7 @@ module.exports = {
       snow: "#F7F7DF",
     },
     fontFamily: {
-      sans: ["inter"],
+      sans: ["helvetica"],
     },
     extend: {},
     screens: {},
