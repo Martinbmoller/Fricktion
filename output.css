@@ -2637,6 +2637,11 @@ h1 {
     padding-bottom: 8rem;
   }
 
+  .lg\:py-0 {
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+
   .lg\:pt-0 {
     padding-top: 0px;
   }
@@ -2715,6 +2720,10 @@ h1 {
 
   .\32xl\:p-20 {
     padding: 5rem;
+  }
+
+  .\32xl\:p-16 {
+    padding: 4rem;
   }
 
   .\32xl\:px-16 {
