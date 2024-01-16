@@ -4,7 +4,7 @@ module.exports = {
   theme: {
     colors: {
       sun: "#E3A924",
-      forest: "#3F441E",
+      forest: "#383D1A",
       stone: "#140F08",
       snow: "#F7F7DF",
     },

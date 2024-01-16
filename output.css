@@ -1788,7 +1788,7 @@ video {
 
 .bg-forest {
   --tw-bg-opacity: 1;
-  background-color: rgb(63 68 30 / var(--tw-bg-opacity));
+  background-color: rgb(56 61 26 / var(--tw-bg-opacity));
 }
 
 .bg-snow\/5 {
@@ -2097,6 +2097,10 @@ video {
 
 .text-stone\/60 {
   color: rgb(20 15 8 / 0.6);
+}
+
+.text-snow\/50 {
+  color: rgb(247 247 223 / 0.5);
 }
 
 .underline {
@@ -2540,20 +2544,12 @@ h1 {
     padding-right: 1rem;
   }
 
-  .sm\:pt-0 {
-    padding-top: 0px;
-  }
-
-  .sm\:pl-4 {
-    padding-left: 1rem;
-  }
-
-  .sm\:pr-4 {
-    padding-right: 1rem;
-  }
-
   .sm\:pb-6 {
     padding-bottom: 1.5rem;
+  }
+
+  .sm\:pt-0 {
+    padding-top: 0px;
   }
 
   .sm\:text-base {
