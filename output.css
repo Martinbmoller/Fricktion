@@ -677,14 +677,6 @@ video {
   grid-column-start: 2;
 }
 
-.col-start-3 {
-  grid-column-start: 3;
-}
-
-.col-start-4 {
-  grid-column-start: 4;
-}
-
 .col-end-2 {
   grid-column-end: 2;
 }
@@ -824,6 +816,10 @@ video {
   height: 2.5rem;
 }
 
+.w-10 {
+  width: 2.5rem;
+}
+
 .w-\[this-is\\\\\] {
   width: this-is\\;
 }
@@ -838,10 +834,6 @@ video {
 
 .w-full {
   width: 100%;
-}
-
-.w-10 {
-  width: 2.5rem;
 }
 
 .flex-shrink {
@@ -1368,24 +1360,16 @@ video {
   gap: 4rem;
 }
 
-.gap-2 {
-  gap: 0.5rem;
+.gap-32 {
+  gap: 8rem;
 }
 
 .gap-4 {
   gap: 1rem;
 }
 
-.gap-32 {
-  gap: 8rem;
-}
-
 .gap-8 {
   gap: 2rem;
-}
-
-.gap-6 {
-  gap: 1.5rem;
 }
 
 .space-x-2 > :not([hidden]) ~ :not([hidden]) {
@@ -1442,12 +1426,12 @@ video {
   border-style: none;
 }
 
-.divide-snow\/30 > :not([hidden]) ~ :not([hidden]) {
-  border-color: rgb(247 247 223 / 0.3);
-}
-
 .divide-earth\/30 > :not([hidden]) ~ :not([hidden]) {
   border-color: rgb(38 24 4 / 0.3);
+}
+
+.divide-snow\/30 > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgb(247 247 223 / 0.3);
 }
 
 .place-self-auto {
@@ -1830,10 +1814,6 @@ video {
   background-color: rgb(56 61 26 / var(--tw-bg-opacity));
 }
 
-.bg-stone\/5 {
-  background-color: rgb(20 15 8 / 0.05);
-}
-
 .bg-sun {
   --tw-bg-opacity: 1;
   background-color: rgb(227 169 36 / var(--tw-bg-opacity));
@@ -1962,14 +1942,14 @@ video {
   padding-right: 4rem;
 }
 
-.py-32 {
-  padding-top: 8rem;
-  padding-bottom: 8rem;
-}
-
 .py-0 {
   padding-top: 0px;
   padding-bottom: 0px;
+}
+
+.py-32 {
+  padding-top: 8rem;
+  padding-bottom: 8rem;
 }
 
 .py-4 {
@@ -1979,10 +1959,6 @@ video {
 
 .pb-32 {
   padding-bottom: 8rem;
-}
-
-.pt-0 {
-  padding-top: 0px;
 }
 
 .pt-16 {
@@ -2052,11 +2028,6 @@ video {
 .text-3xl {
   font-size: 1.875rem;
   line-height: 2.25rem;
-}
-
-.text-base {
-  font-size: 1rem;
-  line-height: 1.5rem;
 }
 
 .font-bold {
@@ -2148,6 +2119,10 @@ video {
   color: rgb(38 24 4 / var(--tw-text-opacity));
 }
 
+.text-earth\/60 {
+  color: rgb(38 24 4 / 0.6);
+}
+
 .text-snow {
   --tw-text-opacity: 1;
   color: rgb(247 247 223 / var(--tw-text-opacity));
@@ -2155,19 +2130,6 @@ video {
 
 .text-snow\/60 {
   color: rgb(247 247 223 / 0.6);
-}
-
-.text-stone {
-  --tw-text-opacity: 1;
-  color: rgb(20 15 8 / var(--tw-text-opacity));
-}
-
-.text-stone\/60 {
-  color: rgb(20 15 8 / 0.6);
-}
-
-.text-earth\/60 {
-  color: rgb(38 24 4 / 0.6);
 }
 
 .underline {
@@ -2569,41 +2531,8 @@ h1 {
 }
 
 @media (min-width: 320px) {
-  .sm\:flex {
-    display: flex;
-  }
-
-  .sm\:flex-col {
-    flex-direction: column;
-  }
-
-  .sm\:gap-2 {
-    gap: 0.5rem;
-  }
-
-  .sm\:gap-6 {
-    gap: 1.5rem;
-  }
-
   .sm\:p-4 {
     padding: 1rem;
-  }
-
-  .sm\:p-6 {
-    padding: 1.5rem;
-  }
-
-  .sm\:px-4 {
-    padding-left: 1rem;
-    padding-right: 1rem;
-  }
-
-  .sm\:pb-6 {
-    padding-bottom: 1.5rem;
-  }
-
-  .sm\:pt-0 {
-    padding-top: 0px;
   }
 
   .sm\:underline {
@@ -2612,50 +2541,14 @@ h1 {
 }
 
 @media (min-width: 768px) {
-  .md\:flex {
-    display: flex;
-  }
-
-  .md\:flex-col {
-    flex-direction: column;
-  }
-
-  .md\:gap-2 {
-    gap: 0.5rem;
-  }
-
-  .md\:gap-8 {
-    gap: 2rem;
-  }
-
   .md\:p-8 {
     padding: 2rem;
-  }
-
-  .md\:pt-0 {
-    padding-top: 0px;
   }
 }
 
 @media (min-width: 1024px) {
-  .lg\:grid {
-    display: grid;
-  }
-
-  .lg\:grid-cols-4 {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .lg\:gap-12 {
-    gap: 3rem;
-  }
-
   .lg\:p-12 {
     padding: 3rem;
-  }
-
-  .lg\:pt-0 {
-    padding-top: 0px;
   }
 }
 
@@ -2668,45 +2561,13 @@ h1 {
 }
 
 @media (min-width: 1440px) {
-  .xl\:grid {
-    display: grid;
-  }
-
-  .xl\:grid-cols-4 {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .xl\:gap-16 {
-    gap: 4rem;
-  }
-
   .xl\:p-16 {
     padding: 4rem;
-  }
-
-  .xl\:pt-0 {
-    padding-top: 0px;
   }
 }
 
 @media (min-width: 1920px) {
-  .\32xl\:grid {
-    display: grid;
-  }
-
-  .\32xl\:grid-cols-4 {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .\32xl\:gap-20 {
-    gap: 5rem;
-  }
-
   .\32xl\:p-20 {
     padding: 5rem;
-  }
-
-  .\32xl\:pt-0 {
-    padding-top: 0px;
   }
 }
