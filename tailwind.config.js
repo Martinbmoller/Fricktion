@@ -7,6 +7,7 @@ module.exports = {
       forest: "#383D1A",
       stone: "#140F08",
       snow: "#F7F7DF",
+      earth: "#261804",
     },
     fontFamily: {
       sans: ["helvetica"],
