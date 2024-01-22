@@ -13,20 +13,38 @@
     <title>Fricktion</title>
   </head>
   <body class="bg-sun text-earth font-sans font-light text-3xl leading-normal">
-    <header class="flex justify-start p-16">
-      <a
-        href="index.html"
-        class="flex gap-4 items-center text-earth hover:italic"
-      >
-        <img src="../images/CaretLeft.svg" class="w-10 h-10" />
-        <p>Back</p>
-      </a>
-    </header>
-    <main class="px-16 py-0 divide-y divide-earth/30">
-      <section class="flex flex-col pb-32 pt-16 gap-16">
-        <h1>Gå ihop</h1>
-        <p class="text-earth/60">By Fricky</p>
+    <header
+      class="bg-cover bg-no-repeat flex flex-col px-16 gap-0"
+      style="background-image: url('../images/Fricktion.png')"
+    >
+      <span class="py-16 w-fit">
+        <a
+          href="index.html"
+          class="flex gap-4 items-center text-snow hover:italic hover:text-sun"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="w-10 h-10"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M15.75 19.5 8.25 12l7.5-7.5"
+            />
+          </svg>
+          <p>Back</p>
+        </a>
+      </span>
+      <section class="flex flex-col gap-16 pt-16 pb-32">
+        <h1 class="text-snow">Gå ihop</h1>
+        <p class="text-snow/60">By Fricky</p>
       </section>
+    </header>
+    <main class="divide-y divide-earth/30 px-16">
       <section class="flex flex-col py-32 gap-32">
         <div class="grid grid-cols-4 gap-16">
           <p class="text-earth/60 col-start-1 col-end-2">Verse 1</p>
