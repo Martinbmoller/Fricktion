@@ -813,6 +813,10 @@ video {
   height: fit-content;
 }
 
+.max-h-full {
+  max-height: 100%;
+}
+
 .w-\[this-is\\\\\] {
   width: this-is\\;
 }
