@@ -12,15 +12,17 @@
     <link href="/output.css" rel="stylesheet" />
     <title>Fricktion</title>
   </head>
-  <body class="bg-sun text-earth font-sans font-light text-3xl leading-normal">
+  <body
+    class="bg-sun text-earth font-sans font-light leading-normal sm:text-lg xl:text-3xl"
+  >
     <header
-      class="bg-cover bg-center bg-no-repeat flex flex-col px-16 gap-0"
+      class="bg-cover bg-center bg-no-repeat sm:flex sm:flex-col sm:px-4 sm:py-16 sm:h-screen sm:justify-between xl:flex xl:flex-col xl:px-16 xl:pt-16 xl:pb-32"
       style="background-image: url('../images/Moonshine.png')"
     >
-      <span class="py-16 w-fit">
+      <span class="w-fit">
         <a
           href="index.html"
-          class="flex gap-4 items-center text-snow hover:italic hover:text-sun"
+          class="flex items-center sm:gap-2 xl:gap-4 text-snow hover:italic hover:text-sun"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -28,7 +30,7 @@
             viewBox="0 0 24 24"
             stroke-width="1.5"
             stroke="currentColor"
-            class="w-10 h-10"
+            class="sm:w-8 sm:h-8 xl:w-10 xl:h-10"
           >
             <path
               stroke-linecap="sharp"
@@ -36,17 +38,20 @@
               d="M15.75 19.5 8.25 12l7.5-7.5"
             />
           </svg>
-          <p>Back</p>
+          <p class="sm:text-2xl xl:text-3xl">Back</p>
         </a>
       </span>
-      <section class="flex flex-col gap-16 pt-16 pb-32">
-        <h1 class="text-snow">Moonshine</h1>
+      <section class="flex flex-col sm:gap-8 xl:gap-16">
+        <h1 class="text-snow sm:hidden xl:block">Moonshine</h1>
+        <h2 class="text-snow xl:hidden sm:block">Moonshine</h2>
         <p class="text-snow/60">By Fricky</p>
       </section>
     </header>
-    <main class="divide-y divide-earth/30 px-16">
-      <section class="flex flex-col py-32 gap-32">
-        <div class="grid grid-cols-4 gap-16">
+    <main class="divide-y divide-earth/30 sm:px-4 xl:px-16">
+      <section class="flex flex-col sm:py-16 sm:gap-16 xl:py-32 xl:gap-32">
+        <div
+          class="sm:flex sm:flex-col sm:gap-2 xl:grid xl:grid-cols-4 xl:gap-16"
+        >
           <p class="text-earth/60 col-start-1 col-end-2">Verse 1</p>
           <p class="col-start-2 col-span-3">
             Jag tycker vi ska gå ihop, vi ska gå ihop du å jag <br />
@@ -61,7 +66,9 @@
             Vi kan väl gå ihop, du kan få mig tro att det en "Prom"
           </p>
         </div>
-        <div class="grid grid-cols-4 gap-16">
+        <div
+          class="sm:flex sm:flex-col sm:gap-2 xl:grid xl:grid-cols-4 xl:gap-16"
+        >
           <p class="text-earth/60 col-start-1 col-end-2">Verse 2</p>
           <p class="col-start-2 col-span-3">
             Fortsätt ge av vad ditt hjärta har <br />
@@ -76,7 +83,9 @@
             För du vet det är en lång bit kvar
           </p>
         </div>
-        <div class="grid grid-cols-4 gap-16">
+        <div
+          class="sm:flex sm:flex-col sm:gap-2 xl:grid xl:grid-cols-4 xl:gap-16"
+        >
           <p class="text-earth/60 col-start-1 col-end-2">Outro</p>
           <p class="col-start-2 col-span-3">
             When you take time to go out into a natural setting <br />
@@ -88,30 +97,48 @@
           </p>
         </div>
       </section>
-      <section class="flex flex-col gap-8 py-32">
-        <div class="grid grid-cols-4 gap-16">
+      <section class="flex flex-col sm:gap-8 sm:py-16 xl:gap-8 xl:py-32">
+        <div
+          class="sm:flex sm:flex-col sm:gap-2 xl:grid xl:grid-cols-4 xl:gap-16"
+        >
           <p class="text-earth/60 col-start-1 col-end-2">Written by</p>
           <p class="col-start-2 col-span-3">Erik "Fricky" Friman</p>
         </div>
-        <div class="grid grid-cols-4 gap-16">
+        <div
+          class="sm:flex sm:flex-col sm:gap-2 xl:grid xl:grid-cols-4 xl:gap-16"
+        >
           <p class="text-earth/60 col-start-1 col-end-2">Produced by</p>
           <p class="col-start-2 col-span-3">Alexander "Academics" Juneblad</p>
         </div>
-        <div class="grid grid-cols-4 gap-16">
+        <div
+          class="sm:flex sm:flex-col sm:gap-2 xl:grid xl:grid-cols-4 xl:gap-16"
+        >
           <p class="text-earth/60 col-start-1 col-end-2">Drums by</p>
           <p class="col-start-2 col-span-3">Erik "Fricky" Friman</p>
         </div>
-        <div class="grid grid-cols-4 gap-16">
-          <p class="text-earth/60 col-start-1 col-end-2">Guitar by</p>
-          <p class="col-start-2 col-span-3">Joel Kiviaho</p>
+        <div
+          class="sm:flex sm:flex-col sm:gap-2 xl:grid xl:grid-cols-4 xl:gap-16"
+        >
+          <p class="text-earth/60 col-start-1 col-end-2">Fretless bass by</p>
+          <p class="col-start-2 col-span-3">Mats Sandahl</p>
         </div>
-        <div class="grid grid-cols-4 gap-16">
+        <div
+          class="sm:flex sm:flex-col sm:gap-2 xl:grid xl:grid-cols-4 xl:gap-16"
+        >
           <p class="text-earth/60 col-start-1 col-end-2">Recorded</p>
-          <p class="col-start-2 col-span-3">Jan 2020, Röda Paradise</p>
+          <p class="col-start-2 col-span-3">January 2020, Röda Paradise</p>
         </div>
-        <div class="grid grid-cols-4 gap-16">
+        <div
+          class="sm:flex sm:flex-col sm:gap-2 xl:grid xl:grid-cols-4 xl:gap-16"
+        >
+          <p class="text-earth/60 col-start-1 col-end-2">Re-recorded</p>
+          <p class="col-start-2 col-span-3">April 2021, Swisjen</p>
+        </div>
+        <div
+          class="sm:flex sm:flex-col sm:gap-2 xl:grid xl:grid-cols-4 xl:gap-16"
+        >
           <p class="text-earth/60 col-start-1 col-end-2">Release date</p>
-          <p class="col-start-2 col-span-3">June 3, 2021</p>
+          <p class="col-start-2 col-span-3">May 28, 2021</p>
         </div>
       </section>
     </main>

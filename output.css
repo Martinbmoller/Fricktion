@@ -2124,6 +2124,11 @@ video {
   color: rgb(247 247 223 / 0.6);
 }
 
+.text-sun {
+  --tw-text-opacity: 1;
+  color: rgb(227 169 36 / var(--tw-text-opacity));
+}
+
 .underline {
   text-decoration-line: underline;
 }
