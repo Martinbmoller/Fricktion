@@ -2523,8 +2523,16 @@ h1 {
 }
 
 @media (min-width: 320px) {
+  .sm\:invisible {
+    visibility: hidden;
+  }
+
   .sm\:flex {
     display: flex;
+  }
+
+  .sm\:hidden {
+    display: none;
   }
 
   .sm\:flex-row {
@@ -2617,6 +2625,10 @@ h1 {
 }
 
 @media (min-width: 1440px) {
+  .xl\:visible {
+    visibility: visible;
+  }
+
   .xl\:flex {
     display: flex;
   }
