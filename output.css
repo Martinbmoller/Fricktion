@@ -2634,6 +2634,10 @@ h2 {
     padding-top: 2rem;
   }
 
+  .sm\:pt-52 {
+    padding-top: 13rem;
+  }
+
   .sm\:text-2xl {
     font-size: 1.5rem;
     line-height: 2rem;
@@ -2751,6 +2755,10 @@ h2 {
 
   .xl\:pt-16 {
     padding-top: 4rem;
+  }
+
+  .xl\:pt-32 {
+    padding-top: 8rem;
   }
 
   .xl\:text-3xl {
