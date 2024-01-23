@@ -2674,6 +2674,10 @@ h2 {
     line-height: 1.75rem;
   }
 
+  .sm\:leading-normal {
+    line-height: 1.5;
+  }
+
   .sm\:underline {
     text-decoration-line: underline;
   }
@@ -2798,5 +2802,9 @@ h2 {
   .xl\:text-3xl {
     font-size: 1.875rem;
     line-height: 2.25rem;
+  }
+
+  .xl\:leading-normal {
+    line-height: 1.5;
   }
 }
