@@ -2508,6 +2508,15 @@ h2 {
     height: 100vh;
   }
 
+  .sm\:h-full {
+    height: 100%;
+  }
+
+  .sm\:max-h-fit {
+    max-height: -moz-fit-content;
+    max-height: fit-content;
+  }
+
   .sm\:w-8 {
     width: 2rem;
   }
@@ -2641,6 +2650,10 @@ h2 {
 
   .xl\:h-full {
     height: 100%;
+  }
+
+  .xl\:h-screen {
+    height: 100vh;
   }
 
   .xl\:w-10 {
