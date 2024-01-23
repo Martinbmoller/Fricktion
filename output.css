@@ -653,6 +653,14 @@ video {
   isolation: auto;
 }
 
+.z-0 {
+  z-index: 0;
+}
+
+.z-10 {
+  z-index: 10;
+}
+
 .col-span-3 {
   grid-column: span 3 / span 3;
 }
@@ -811,6 +819,10 @@ video {
 .h-fit {
   height: -moz-fit-content;
   height: fit-content;
+}
+
+.min-h-full {
+  min-height: 100%;
 }
 
 .w-\[this-is\\\\\] {
@@ -2520,6 +2532,10 @@ h2 {
     gap: 2rem;
   }
 
+  .sm\:bg-scroll {
+    background-attachment: scroll;
+  }
+
   .sm\:p-4 {
     padding: 1rem;
   }
@@ -2597,6 +2613,10 @@ h2 {
 @media (min-width: 1440px) {
   .xl\:visible {
     visibility: visible;
+  }
+
+  .xl\:fixed {
+    position: fixed;
   }
 
   .xl\:block {
