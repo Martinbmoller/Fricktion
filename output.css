@@ -800,20 +800,12 @@ video {
   display: none;
 }
 
-.h-10 {
-  height: 2.5rem;
-}
-
 .h-full {
   height: 100%;
 }
 
 .h-screen {
   height: 100vh;
-}
-
-.w-10 {
-  width: 2.5rem;
 }
 
 .w-\[this-is\\\\\] {
@@ -1161,10 +1153,6 @@ video {
   grid-auto-flow: column dense;
 }
 
-.grid-cols-4 {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-}
-
 .flex-row {
   flex-direction: row;
 }
@@ -1351,22 +1339,6 @@ video {
 
 .gap-0 {
   gap: 0px;
-}
-
-.gap-16 {
-  gap: 4rem;
-}
-
-.gap-32 {
-  gap: 8rem;
-}
-
-.gap-4 {
-  gap: 1rem;
-}
-
-.gap-8 {
-  gap: 2rem;
 }
 
 .space-x-2 > :not([hidden]) ~ :not([hidden]) {
@@ -1934,29 +1906,6 @@ video {
      object-fit: scale-down;
 }
 
-.px-16 {
-  padding-left: 4rem;
-  padding-right: 4rem;
-}
-
-.py-16 {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
-
-.py-32 {
-  padding-top: 8rem;
-  padding-bottom: 8rem;
-}
-
-.pb-32 {
-  padding-bottom: 8rem;
-}
-
-.pt-16 {
-  padding-top: 4rem;
-}
-
 .text-left {
   text-align: left;
 }
@@ -2015,11 +1964,6 @@ video {
 
 .font-sans {
   font-family: helvetica;
-}
-
-.text-3xl {
-  font-size: 1.875rem;
-  line-height: 2.25rem;
 }
 
 .font-bold {
@@ -2098,10 +2042,6 @@ video {
   font-variant-numeric: var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction);
 }
 
-.leading-normal {
-  line-height: 1.5;
-}
-
 .text-\[\#336699\]\/\[\.35\] {
   color: rgb(51 102 153 / .35);
 }
@@ -2122,11 +2062,6 @@ video {
 
 .text-snow\/60 {
   color: rgb(247 247 223 / 0.6);
-}
-
-.text-sun {
-  --tw-text-opacity: 1;
-  color: rgb(227 169 36 / var(--tw-text-opacity));
 }
 
 .underline {
@@ -2560,14 +2495,6 @@ h2 {
     height: 100vh;
   }
 
-  .sm\:h-full {
-    height: 100%;
-  }
-
-  .sm\:min-h-screen {
-    min-height: 100vh;
-  }
-
   .sm\:w-8 {
     width: 2rem;
   }
@@ -2580,20 +2507,12 @@ h2 {
     justify-content: space-between;
   }
 
-  .sm\:gap-0 {
-    gap: 0px;
-  }
-
   .sm\:gap-16 {
     gap: 4rem;
   }
 
   .sm\:gap-2 {
     gap: 0.5rem;
-  }
-
-  .sm\:gap-4 {
-    gap: 1rem;
   }
 
   .sm\:gap-8 {
@@ -2619,11 +2538,6 @@ h2 {
     padding-bottom: 1rem;
   }
 
-  .sm\:py-8 {
-    padding-top: 2rem;
-    padding-bottom: 2rem;
-  }
-
   .sm\:pb-0 {
     padding-bottom: 0px;
   }
@@ -2634,10 +2548,6 @@ h2 {
 
   .sm\:pb-4 {
     padding-bottom: 1rem;
-  }
-
-  .sm\:pb-8 {
-    padding-bottom: 2rem;
   }
 
   .sm\:pt-0 {
@@ -2654,14 +2564,6 @@ h2 {
 
   .sm\:pt-4 {
     padding-top: 1rem;
-  }
-
-  .sm\:pt-8 {
-    padding-top: 2rem;
-  }
-
-  .sm\:pt-52 {
-    padding-top: 13rem;
   }
 
   .sm\:text-2xl {
@@ -2740,10 +2642,6 @@ h2 {
     flex-direction: column;
   }
 
-  .xl\:gap-0 {
-    gap: 0px;
-  }
-
   .xl\:gap-16 {
     gap: 4rem;
   }
@@ -2775,11 +2673,6 @@ h2 {
   .xl\:px-16 {
     padding-left: 4rem;
     padding-right: 4rem;
-  }
-
-  .xl\:py-16 {
-    padding-top: 4rem;
-    padding-bottom: 4rem;
   }
 
   .xl\:py-32 {
