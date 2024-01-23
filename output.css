@@ -808,15 +808,6 @@ video {
   height: 100vh;
 }
 
-.h-fit {
-  height: -moz-fit-content;
-  height: fit-content;
-}
-
-.max-h-full {
-  max-height: 100%;
-}
-
 .w-\[this-is\\\\\] {
   width: this-is\\;
 }
@@ -1821,10 +1812,6 @@ video {
   background-size: cover;
 }
 
-.bg-auto {
-  background-size: auto;
-}
-
 .bg-fixed {
   background-attachment: fixed;
 }
@@ -2488,14 +2475,6 @@ h2 {
     visibility: hidden;
   }
 
-  .sm\:static {
-    position: static;
-  }
-
-  .sm\:sticky {
-    position: sticky;
-  }
-
   .sm\:block {
     display: block;
   }
@@ -2512,27 +2491,8 @@ h2 {
     height: 2rem;
   }
 
-  .sm\:h-screen {
-    height: 100vh;
-  }
-
   .sm\:h-full {
     height: 100%;
-  }
-
-  .sm\:h-fit {
-    height: -moz-fit-content;
-    height: fit-content;
-  }
-
-  .sm\:max-h-fit {
-    max-height: -moz-fit-content;
-    max-height: fit-content;
-  }
-
-  .sm\:min-h-fit {
-    min-height: -moz-fit-content;
-    min-height: fit-content;
   }
 
   .sm\:w-8 {
@@ -2541,10 +2501,6 @@ h2 {
 
   .sm\:flex-col {
     flex-direction: column;
-  }
-
-  .sm\:justify-between {
-    justify-content: space-between;
   }
 
   .sm\:gap-16 {
@@ -2557,10 +2513,6 @@ h2 {
 
   .sm\:gap-8 {
     gap: 2rem;
-  }
-
-  .sm\:bg-fixed {
-    background-attachment: fixed;
   }
 
   .sm\:p-4 {
@@ -2642,16 +2594,8 @@ h2 {
     visibility: visible;
   }
 
-  .xl\:sticky {
-    position: sticky;
-  }
-
   .xl\:block {
     display: block;
-  }
-
-  .xl\:flex {
-    display: flex;
   }
 
   .xl\:grid {
@@ -2688,10 +2632,6 @@ h2 {
 
   .xl\:grid-cols-4 {
     grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .xl\:flex-col {
-    flex-direction: column;
   }
 
   .xl\:gap-16 {
