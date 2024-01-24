@@ -17,6 +17,20 @@
   }
   h2 {
     font-family: Helvetica, sans-serif;
+    font-size: 180px;
+    line-height: normal;
+    font-weight: 300;
+    font-style: italic;
+  }
+  h3 {
+    font-family: Helvetica, sans-serif;
+    font-size: 120px;
+    line-height: normal;
+    font-weight: 300;
+    font-style: italic;
+  }
+  h4 {
+    font-family: Helvetica, sans-serif;
     font-size: 60px;
     line-height: normal;
     font-weight: 300;
