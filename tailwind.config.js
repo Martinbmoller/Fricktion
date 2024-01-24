@@ -15,16 +15,17 @@ module.exports = {
     extend: {
       keyframes: {
         change: {
-          "10%": { "background-image": "url('../images/Gaihop.png')" },
-          "20%": { "background-image": "url('../images/Moonshine.png')" },
-          "30%": { "background-image": "url('../images/Hopper.png')" },
-          "40%": { "background-image": "url('../images/Tankatanka.png')" },
-          "50%": { "background-image": "url('../images/Bubbla.png')" },
-          "60%": { "background-image": "url('../images/Karpt2.png')" },
-          "70%": { "background-image": "url('../images/Svart.png')" },
-          "80%": { "background-image": "url('../images/Fricktion.png')" },
-          "90%": { "background-image": "url('../images/Peaceretreat.png')" },
-          "100%": { "background-image": "url('../images/Speciellt.png')" },
+          "0%": { "background-image": "url('../images/Gaihop.png')" },
+          "10%": { "background-image": "url('../images/Moonshine.png')" },
+          "20%": { "background-image": "url('../images/Hopper.png')" },
+          "30%": { "background-image": "url('../images/Tankatanka.png')" },
+          "40%": { "background-image": "url('../images/Bubbla.png')" },
+          "50%": { "background-image": "url('../images/Karpt2.png')" },
+          "60%": { "background-image": "url('../images/Svart.png')" },
+          "70%": { "background-image": "url('../images/Fricktion.png')" },
+          "80%": { "background-image": "url('../images/Peaceretreat.png')" },
+          "90%": { "background-image": "url('../images/Speciellt.png')" },
+          "100%": { "background-image": "url('../images/Extra.png')" },
         },
       },
       animation: {
