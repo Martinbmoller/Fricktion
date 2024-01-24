@@ -28,7 +28,7 @@ module.exports = {
         },
       },
       animation: {
-        slideshow: "change 100s linear infinite",
+        slideshow: "change 60s linear infinite",
       },
     },
     screens: {

@@ -932,7 +932,7 @@ video {
 }
 
 .animate-slideshow {
-  animation: change 100s linear infinite;
+  animation: change 60s linear infinite;
 }
 
 .touch-auto {
@@ -2561,6 +2561,10 @@ h4 {
     height: 2rem;
   }
 
+  .sm\:h-full {
+    height: 100%;
+  }
+
   .sm\:w-8 {
     width: 2rem;
   }
@@ -2738,8 +2742,58 @@ h4 {
     height: 100%;
   }
 
+  .lg\:h-screen {
+    height: 100vh;
+  }
+
   .lg\:w-full {
     width: 100%;
+  }
+
+  @keyframes change {
+    10% {
+      background-image: url('../images/Gaihop.png');
+    }
+
+    20% {
+      background-image: url('../images/Moonshine.png');
+    }
+
+    30% {
+      background-image: url('../images/Hopper.png');
+    }
+
+    40% {
+      background-image: url('../images/Tankatanka.png');
+    }
+
+    50% {
+      background-image: url('../images/Bubbla.png');
+    }
+
+    60% {
+      background-image: url('../images/Karpt2.png');
+    }
+
+    70% {
+      background-image: url('../images/Svart.png');
+    }
+
+    80% {
+      background-image: url('../images/Fricktion.png');
+    }
+
+    90% {
+      background-image: url('../images/Peaceretreat.png');
+    }
+
+    100% {
+      background-image: url('../images/Speciellt.png');
+    }
+  }
+
+  .lg\:animate-slideshow {
+    animation: change 60s linear infinite;
   }
 
   .lg\:grid-cols-2 {
