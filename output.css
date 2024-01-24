@@ -641,10 +641,6 @@ video {
   inset: -0.25rem;
 }
 
-.inset-0 {
-  inset: 0px;
-}
-
 .end-1 {
   inset-inline-end: 0.25rem;
 }
@@ -655,14 +651,6 @@ video {
 
 .isolation-auto {
   isolation: auto;
-}
-
-.z-0 {
-  z-index: 0;
-}
-
-.z-10 {
-  z-index: 10;
 }
 
 .col-span-3 {
@@ -820,23 +808,6 @@ video {
   height: 100vh;
 }
 
-.h-fit {
-  height: -moz-fit-content;
-  height: fit-content;
-}
-
-.max-h-screen {
-  max-height: 100vh;
-}
-
-.max-h-full {
-  max-height: 100%;
-}
-
-.min-h-screen {
-  min-height: 100vh;
-}
-
 .w-\[this-is\\\\\] {
   width: this-is\\;
 }
@@ -916,6 +887,52 @@ video {
 
 .transform-none {
   transform: none;
+}
+
+@keyframes change {
+  10% {
+    background-image: url('../images/Gaihop.png');
+  }
+
+  20% {
+    background-image: url('../images/Moonshine.png');
+  }
+
+  30% {
+    background-image: url('../images/Hopper.png');
+  }
+
+  40% {
+    background-image: url('../images/Tankatanka.png');
+  }
+
+  50% {
+    background-image: url('../images/Bubbla.png');
+  }
+
+  60% {
+    background-image: url('../images/Karpt2.png');
+  }
+
+  70% {
+    background-image: url('../images/Svart.png');
+  }
+
+  80% {
+    background-image: url('../images/Fricktion.png');
+  }
+
+  90% {
+    background-image: url('../images/Peaceretreat.png');
+  }
+
+  100% {
+    background-image: url('../images/Speciellt.png');
+  }
+}
+
+.animate-slideshow {
+  animation: change 100s linear infinite;
 }
 
 .touch-auto {
