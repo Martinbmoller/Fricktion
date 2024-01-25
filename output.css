@@ -2855,10 +2855,6 @@ h4 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .xl\:grid-cols-4 {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
   .xl\:gap-16 {
     gap: 4rem;
   }
@@ -2873,10 +2869,6 @@ h4 {
 
   .xl\:gap-8 {
     gap: 2rem;
-  }
-
-  .xl\:bg-fixed {
-    background-attachment: fixed;
   }
 
   .xl\:p-16 {
@@ -2895,10 +2887,6 @@ h4 {
 
   .xl\:pb-32 {
     padding-bottom: 8rem;
-  }
-
-  .xl\:pt-16 {
-    padding-top: 4rem;
   }
 
   .xl\:pt-32 {
