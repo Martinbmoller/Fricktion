@@ -10,14 +10,14 @@
 @layer utilities {
   h1 {
     font-family: Helvetica, sans-serif;
-    font-size: 230px;
+    font-size: 200px;
     line-height: normal;
     font-weight: 300;
     font-style: italic;
   }
   h2 {
     font-family: Helvetica, sans-serif;
-    font-size: 180px;
+    font-size: 160px;
     line-height: normal;
     font-weight: 300;
     font-style: italic;
