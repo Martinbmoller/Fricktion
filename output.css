@@ -936,7 +936,7 @@ video {
 }
 
 .animate-slideshow {
-  animation: change 60s linear infinite;
+  animation: change 60s ease-in-out infinite;
 }
 
 .touch-auto {
