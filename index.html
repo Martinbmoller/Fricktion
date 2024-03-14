@@ -11,6 +11,30 @@
     />
     <link href="/output.css" rel="stylesheet" />
     <title>Fricktion</title>
+    <script>
+      function prefetchImages() {
+        const images = [
+          "../images/Gaihop.png",
+          "../images/Moonshine.png",
+          "../images/Hopper.png",
+          "../images/Tankatanka.png",
+          "../images/Bubbla.png",
+          "../images/Karpt2.png",
+          "../images/Svart.png",
+          "../images/Fricktion.png",
+          "../images/Peaceretreat.png",
+          "../images/Speciellt.png",
+          "../images/Extra.png",
+        ];
+
+        images.forEach((imageSrc) => {
+          const image = new Image();
+          image.src = imageSrc;
+        });
+      }
+
+      window.addEventListener("load", prefetchImages);
+    </script>
   </head>
   <body
     class="bg-forest text-snow font-sans leading-normal sm:text-lg md:text-lg lg:text-2xl xl:text-3xl"
