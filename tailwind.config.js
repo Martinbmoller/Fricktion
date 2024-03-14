@@ -29,7 +29,7 @@ module.exports = {
         },
       },
       animation: {
-        slideshow: "change 60s linear infinite",
+        slideshow: "change 40s linear infinite",
       },
     },
     screens: {
