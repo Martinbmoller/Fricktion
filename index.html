@@ -1,200 +1,935 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      rel="icon"
-      href="../images/fricktion-favicon.ico"
-      type="image/x-icon"
-    />
-    <link href="/output.css" rel="stylesheet" />
     <title>Fricktion</title>
-    <script>
-      function prefetchImages() {
-        const images = [
-          "../images/Gaihop.png",
-          "../images/Moonshine.png",
-          "../images/Hopper.png",
-          "../images/Tankatanka.png",
-          "../images/Bubbla.png",
-          "../images/Karpt2.png",
-          "../images/Svart.png",
-          "../images/Fricktion.png",
-          "../images/Peaceretreat.png",
-          "../images/Speciellt.png",
-          "../images/Extra.png",
-        ];
-
-        images.forEach((imageSrc) => {
-          const image = new Image();
-          image.src = imageSrc;
-        });
-      }
-
-      window.addEventListener("load", prefetchImages);
-    </script>
+    <meta name="description" content="Fricktion by Fricky. Lyrics and credits." />
+    <link rel="icon" href="/images/fricktion-favicon.ico" type="image/x-icon" />
+    <link rel="preload" href="/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="/output.css" rel="stylesheet" />
   </head>
-  <body
-    class="bg-forest text-snow font-sans leading-normal sm:text-lg md:text-lg lg:text-2xl xl:text-3xl"
-  >
-    <main
-      class="bg-cover bg-center bg-no-repeat flex flex-col gap-0 sm:h-full sm:bg-fixed lg:h-screen animate-slideshow lg:fixed"
-    >
-      <section class="sm:p-4 sm:pt-16 md:p-8 md:pt-16 lg:p-12 xl:p-16">
-        <img
-          src="../images/fricktion-logo.svg"
-          alt="Fricktion logo"
-          class="w-screen"
-        />
+  <body class="sheet">
+    <header>
+      <h1><img class="logo" src="/images/fricktion-logo-black.svg" width="1216" height="220" alt="Fricktion" /></h1>
+    </header>
+    <main>
+      <section class="sheet-row sheet-intro">
+        <div class="sheet-aside" lang="en">
+          <p class="preface">
+            The highway between Fricky’s house and the studio cuts through a stretch of Stockholm where the land is fertile and full of growth. It is from this land and its people that these songs are born, and though it is not necessary to know this to enjoy and appreciate them, it does lend a certain understanding to those who care to think about such things.
+          </p>
+          <p class="producer">
+            <span class="producer-name">Erik “Fricky” Friman</span>
+            <span class="producer-role">Executive Producer</span>
+          </p>
+        </div>
+        <picture>
+          <source type="image/avif" srcset="/images/album/side-a-1200.avif 1200w, /images/album/side-a-1800.avif 1800w, /images/album/side-a-2400.avif 2400w" sizes="(min-width: 1920px) 2000px, (min-width: 1024px) 1492px, (min-width: 768px) 985px, 893px" />
+          <img class="photo photo-intro" src="/images/album/side-a-1800.jpg" width="1800" height="1008" alt="Fricky standing in tall grass at the edge of a forest" fetchpriority="high" />
+        </picture>
       </section>
-      <section
-        class="sm:flex sm:flex-col sm:px-4 sm:py-16 sm:gap-16 md:flex md:flex-col md:px-8 md:py-16 md:gap-16 lg:grid lg:grid-cols-2 lg:p-12 lg:gap-12 lg:w-full lg:h-full xl:grid xl:grid-cols-2 xl:p-16 xl:gap-16 xl:w-full xl:h-full"
-      >
-        <div class="flex flex-col sm:gap-8 lg:gap-12 xl:gap-16">
-          <p class="text-snow/60">Side A</p>
-          <ul class="divide-y divide-snow/30 h-full flex flex-col">
-            <a
-              href="gaihop.html"
-              class="flex flex-row grow justify-between sm:text-2xl xl:text-3xl hover:text-sun hover:italic"
-            >
-              <p
-                class="sm:pt-0 sm:pb-4 md:pt-0 md:pb-6 lg:p-0 place-self-center"
-              >
-                Gå ihop
-              </p>
-              <p
-                class="sm:pt-0 sm:pb-4 sm:invisible md:pt-0 md:pb-6 md:visible lg:p-0 place-self-center"
-              >
-                3:03
-              </p>
-            </a>
-
-            <a
-              href="moonshine.html"
-              class="flex flex-row grow justify-between sm:text-2xl xl:text-3xl hover:text-sun hover:italic"
-            >
-              <p class="sm:py-4 md:py-6 lg:p-0 place-self-center">Moonshine</p>
-              <p
-                class="sm:py-4 sm:invisible md:py-6 md:visible lg:p-0 place-self-center"
-              >
-                3:41
-              </p>
-            </a>
-
-            <a
-              href="hopper.html"
-              class="flex flex-row grow justify-between sm:text-2xl xl:text-3xl hover:text-sun hover:italic"
-            >
-              <p class="sm:py-4 md:py-6 lg:p-0 place-self-center">Hopper</p>
-              <p
-                class="sm:py-4 sm:invisible md:py-6 md:visible lg:p-0 place-self-center"
-              >
-                2:40
-              </p>
-            </a>
-            <a
-              href="tankatanka.html"
-              class="flex flex-row grow justify-between sm:text-2xl xl:text-3xl hover:text-sun hover:italic"
-            >
-              <p class="sm:py-4 md:py-6 lg:p-0 place-self-center">
-                Tanka tänka
-              </p>
-              <p
-                class="sm:py-4 sm:invisible md:py-6 md:visible lg:p-0 place-self-center"
-              >
-                3:00
-              </p>
-            </a>
-            <a
-              href="bubbla.html"
-              class="flex flex-row grow justify-between sm:text-2xl xl:text-3xl hover:text-sun hover:italic"
-            >
-              <p
-                class="sm:pt-4 sm:pb-0 md:pt-6 md:pb-0 lg:p-0 place-self-center"
-              >
-                Bubbla
-              </p>
-              <p
-                class="sm:pt-4 sm:pb-0 sm:invisible md:pt-6 md:pb-0 md:visible lg:p-0 place-self-center"
-              >
-                2:40
-              </p>
-            </a>
-          </ul>
+      <section class="sheet-row" id="gaihop">
+        <div class="sheet-aside">
+          <div class="sheet-title"><h2>01 GÅ IHOP</h2></div>
+          <div class="sheet-about">
+            <p>
+              Skriven av Erik “Fricky” Friman<br />
+              Producerad av Alexander “Academics” Juneblad<br />
+              Co-Producerad av Erik “Fricky” Friman<br />
+              Gitarr av Joel Kiviaho
+            </p>
+            <p>
+              Recorded Jan 2020, Röda Paradise
+            </p>
+          </div>
         </div>
-        <div class="flex flex-col sm:gap-8 lg:gap-12 xl:gap-16">
-          <p class="text-snow/60">Side B</p>
-          <ul class="divide-y divide-snow/30 h-full flex flex-col">
-            <a
-              href="karpt2.html"
-              class="flex flex-row grow justify-between sm:text-2xl xl:text-3xl hover:text-sun hover:italic"
-            >
-              <p
-                class="sm:pt-0 sm:pb-4 md:pt-0 md:pb-6 lg:p-0 place-self-center"
-              >
-                Kär Pt. 2
-              </p>
-              <p
-                class="sm:pt-0 sm:pb-4 sm:invisible md:pt-0 md:pb-6 md:visible lg:p-0 place-self-center"
-              >
-                3:38
-              </p>
-            </a>
-            <a
-              href="svart.html"
-              class="flex flex-row grow justify-between sm:text-2xl xl:text-3xl hover:text-sun hover:italic"
-            >
-              <p class="sm:py-4 md:py-6 lg:p-0 place-self-center">Svårt</p>
-              <p
-                class="sm:py-4 sm:invisible md:py-6 md:visible lg:p-0 place-self-center"
-              >
-                4:16
-              </p>
-            </a>
-            <a
-              href="fricktion.html"
-              class="flex flex-row grow justify-between sm:text-2xl xl:text-3xl hover:text-sun hover:italic"
-            >
-              <p class="sm:py-4 md:py-6 lg:p-0 place-self-center">Fricktion</p>
-              <p
-                class="sm:py-4 sm:invisible md:py-6 md:visible lg:p-0 place-self-center"
-              >
-                2:29
-              </p>
-            </a>
-            <a
-              href="peaceretreat.html"
-              class="flex flex-row grow justify-between sm:text-2xl xl:text-3xl hover:text-sun hover:italic"
-            >
-              <p class="sm:py-4 md:py-6 lg:p-0 place-self-center">
-                Peace Retreat (Iceman)
-              </p>
-              <p
-                class="sm:py-4 sm:invisible md:py-6 md:visible lg:p-0 place-self-center"
-              >
-                3:03
-              </p>
-            </a>
-            <a
-              href="speciellt.html"
-              class="flex flex-row grow justify-between sm:text-2xl xl:text-3xl hover:text-sun hover:italic"
-            >
-              <p
-                class="sm:pt-4 sm:pb-0 md:pt-6 md:pb-0 lg:p-0 place-self-center"
-              >
-                Speciellt
-              </p>
-              <p
-                class="sm:pt-4 sm:pb-0 sm:invisible md:pt-6 md:pb-0 md:visible lg:p-0 place-self-center"
-              >
-                4:20
-              </p>
-            </a>
-          </ul>
+        <div class="sheet-body">
+          <div>
+            <p>
+              Jag tycker vi ska gå ihop, vi ska gå ihop du å jag<br />
+              Även om det en lång bit kvar (yä-yä)<br />
+              Jag tycker vi ska gå ihop, vi ska gå ihop (yeah-yeah)<br />
+              Visa vägen att det var du och jag<br />
+              Jag gör gärna dig sällskap, det en lång bit kvar<br />
+              tills vi kliver av igen<br />
+              Vi kliver av vid 9an, i Nangilima<br />
+              Inga vägar som är värda att ta om det int du å jag,<br />
+              åh vet du vad<br />
+              Vi kan vi väl gå ihop, du kan få mig tro att det en<br />
+              "Prom"
+            </p>
+          </div>
+          <div>
+            <p>
+              Fortsätt ge av vad ditt hjärta har<br />
+              Fortsätt ge tills det int finns nån kärlek kvar<br />
+              Men Habesha, vi är här idag, inte färdiga<br />
+              Fortsätt se efter vad hjärtat sa<br />
+              Fortsätt se till att du får ett ärligt svar<br />
+              För sen bär det av<br />
+              och jag bär på allt som kan häva oss -<br />
+              Vi ska upp å flyga bort<br />
+              Så att fjärilar kan få syn på oss<br />
+              Men int skynda nått<br />
+              För du vet att det en lång bit kvar
+            </p>
+          </div>
+          <div>
+            <p class="indent">
+              "When you take time to go out into a natural setting<br />
+              Walking in the park, hiking, picnicking -<br />
+              Infinite creativity can be seen in every tiny flower.<br />
+              Children love to be inspired by natural wonders,<br />
+              and you can support the experience by pointing out,<br />
+              how expanded and free Nature makes us feel."
+            </p>
+          </div>
         </div>
+      </section>
+      <section class="sheet-row" id="moonshine">
+        <div class="sheet-aside">
+          <div class="sheet-title"><h2>02 MOONSHINE</h2></div>
+          <div class="sheet-about">
+            <p>
+              Skriven av Erik “Fricky” Friman<br />
+              Producerad av Alexander “Academics” Juneblad<br />
+              Trummor av Erik “Fricky” Friman<br />
+              Fretless bas av Mats Sandahl
+            </p>
+            <p>
+              Recorded Sep 2019, Röda Paradise<br />
+              Re-recorded Apr 2021, Swisjen
+            </p>
+          </div>
+        </div>
+        <div class="sheet-body">
+          <div>
+            <p>
+              (Yeah, yeah, yeah yeah yeaaah)<br />
+              Baby Jag kan va din loverguy<br />
+              Vi kan gå upp (när en sol faller)
+            </p>
+          </div>
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Du åh jag all night (ye)<br />
+              Vi kan gå upp när en sol faller<br />
+              Vi kan gå ner vi kan göra fire<br />
+              Tända en zut under moonshinet (yä-hä)<br />
+              Du åh jag all night (ye)<br />
+              Vi kan gå upp när en sol faller<br />
+              Vi kan gå ner vi kan göra fire<br />
+              Tända en zut under moonshinet (yä)
+            </p>
+            <p>
+              -<br />
+              Sensai, du vet att jag har en känsla<br />
+              Ja i min mind kan det hända<br />
+              Att jag ibland är för stand by<br />
+              Man vill ha mer av en människa<br />
+              Åh inte minst av nån som närmast<br />
+              Du vet ibland så får man skämmas<br />
+              Men du ska aldrig va ensam (Ooh)
+            </p>
+            <p class="indent">
+              Kom åh sätt dig här, ge mig allt du bär<br />
+              (Ååh) Vi kan ha deeptalk all night<br />
+              De en helt ny värld mellan jord och träd, baby<br />
+              Vi kan ta moonshine all night
+            </p>
+          </div>
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Du åh jag all night (ye)<br />
+              Vi kan gå upp när en sol faller<br />
+              Vi kan gå ner vi kan göra fire<br />
+              Tända en zut under moonshinet (yä-hä)<br />
+              Du åh jag all night (ye)<br />
+              Vi kan gå upp när en sol faller<br />
+              Vi kan gå ner vi kan göra fire<br />
+              Tända en zut under moonshinet (yä)
+            </p>
+            <p>
+              -<br />
+              Sensai, du har inte alltid varit lätt<br />
+              Du vet det har varit mycket Roxette<br />
+              Jag lyssnar på mitt heart om de rätt<br />
+              Åh nu vill du ha svaret I bet (I betcha)<br />
+              Baby du har alltid kunnat sett<br />
+              Saker i mig själv som jag missed (som jag missat)<br />
+              Åh maybe dina ögon är bäst<br />
+              De 20/20 vision I guess
+            </p>
+            <p class="indent">
+              Kom åh sätt dig bredvid<br />
+              Va en vän med till mig<br />
+              Vi kan deeptalk all night<br />
+              Allting som du ger mig<br />
+              De ba känns så safe<br />
+              (Baby) Vi kan ta moonshine All night
+            </p>
+          </div>
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Du åh jag all night (ye)<br />
+              Vi kan gå upp när en sol faller<br />
+              Vi kan gå ner vi kan göra fire<br />
+              Tända en zut under moonshinet (yä-hä)<br />
+              Du åh jag all night (ye)<br />
+              Vi kan gå upp när en sol faller<br />
+              Vi kan gå ner vi kan göra fire<br />
+              Tända en zut under moonshinet (yä)
+            </p>
+          </div>
+          <div>
+            <p>
+              Na-na Na-Na Na Naaa.<br />
+              Ohh-Yeeah<br />
+              Oh. Yeah, Yeeah.<br />
+              Du och jag all night<br />
+              Vi kan gå upp när en sol fall<br />
+              Vi kan gå ner vi kan göra fire<br />
+              Tända en zutt under moonshine,<br />
+              Åååh.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="sheet-row" id="hopper">
+        <div class="sheet-aside">
+          <div class="sheet-title"><h2>03 HOPPER (Featuring 1.Cuz)</h2></div>
+          <div class="sheet-about">
+            <p>
+              Skriven av Erik “Fricky” Friman &amp; 1.Cuz<br />
+              Producerad av Isak von Haartman &amp; Hannes “Nezs” Engström<br />
+              Flöjtar av Erik “Fricky” Friman<br />
+              Gitarr av Joel Kiviaho
+            </p>
+            <p>
+              Recorded Dec 2020, Swisjen
+            </p>
+          </div>
+        </div>
+        <div class="sheet-body">
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Yeah, nu jag känn mig som Picasso<br />
+              Jag får andra artists å bli akward<br />
+              Har gjort här så länge som ja har minns (nu)<br />
+              Känn mig som jag Hopper<br />
+              Tiden kan aldrig gå tillbaks<br />
+              Åh jag brukar va en stranger in the mix<br />
+              Känn mig som Picasso<br />
+              Vilka andra gör sitt eget artwork?<br />
+              Har gjort här så länge som ja har minns (nu)<br />
+              Känner mig som Hopper<br />
+              Tiden kan aldrig gå tillbaks<br />
+              Så det tur att det här livet blev en trip (yeah)
+            </p>
+          </div>
+          <div>
+            <p class="indent">
+              Se mig rulla utme kust i min Range rove<br />
+              Hela fricking världen blev mitt hem så jag<br />
+              stayed home<br />
+              Jag vill ut och ta en puff av en pre-rolled nu<br />
+              Måste njuta inte bara make the Pain go out<br />
+              Jag vill dela av min nature love<br />
+              Så jag passar den till a 1.Cuz<br />
+              Många andra jagar fame åh stuff<br />
+              Men vi har aldrig känt så, wooah
+            </p>
+          </div>
+          <div>
+            <h3>1.Cuz</h3>
+            <p>
+              Jag och Fricky in the woods<br />
+              And we're smoking on the woods<br />
+              Om ni kunde det vi gjort<br />
+              Ni skulle säkert gjort det<br />
+              Aktiv massa booze med sprite i<br />
+              Mitt live är som en film om Spike Lee<br />
+              50 Lax i mina jeans när jag spelar in<br />
+              50 Lax för 100 g's om du kommer hit<br />
+              Dom hatar på en broder bara för han äter<br />
+              Kollar alltid ner för mina tankar väger<br />
+              Som Tony Soprano,<br />
+              Jag får andra gangsters åh bli awkward<br />
+              Har gjort det här så länge som jag minns<br />
+              Ville bli som Pablo, ville bli Money Mitch &amp; El-Chapo<br />
+              Kolla nu hur alla tar en titt<br />
+              (1.Cuz) Jag har redan varit där dom vill va<br />
+              För alla vissna rosor i trakten jag höjer mitt glas<br />
+              (Fricky) Jag hoppas "Hopper" kommer höja vårt gage<br />
+              Så jag kan lägga ut för hela mitt lag<br />
+              (1.Cuz) Skriker FTP, trycker med en TT<br />
+              C63 AMG vem vill ha den, kom se<br />
+              (Fricky) Vi går wee, vi går vroom vroom fort<br />
+              In i tunneln åh sen ut på annan ort
+            </p>
+          </div>
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Yeah, nu jag känn mig som Picasso<br />
+              Jag får andra artists å bli akward<br />
+              Har gjort här så länge som ja har minns (nu)<br />
+              Känn mig som jag Hopper<br />
+              Tiden kan aldrig gå tillbaks<br />
+              Åh jag brukar va en stranger in the mix<br />
+              Känn mig som Picasso<br />
+              Vilka andra gör sitt eget artwork?<br />
+              Har gjort här så länge som ja har minns (nu)<br />
+              Känner mig som Hopper<br />
+              Tiden kan aldrig gå tillbaks<br />
+              Så det tur att det här livet blev en trip (yeah)
+            </p>
+          </div>
+          <div>
+            <p class="indent">
+              Se mig rulla utme kust i min Range rove<br />
+              Hela fricking världen blev mitt hem så jag<br />
+              stayed home<br />
+              Jag vill ut och ta en puff av en pre-rolled nu<br />
+              Måste njuta inte bara make the Pain go out<br />
+              Jag vill dela av min nature love<br />
+              Så jag passar den till a 1.Cuz<br />
+              Många andra jagar fame åh stuff<br />
+              Men vi har aldrig känt så, wooah
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="sheet-row" id="tankatanka">
+        <div class="sheet-aside">
+          <div class="sheet-title"><h2>04 TANKA TÄNKA</h2></div>
+          <div class="sheet-about">
+            <p>
+              Skriven av Erik “Fricky” Friman<br />
+              Producerad av Erik “Fricky” Friman &amp; Nils “Nisj” Svennem Lundberg<br />
+              Gitarr av Joel Kiviaho
+            </p>
+            <p>
+              Recorded Feb 2021, Swisjen
+            </p>
+          </div>
+        </div>
+        <div class="sheet-body">
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Det dags åh tanka nu åh inte ba tänka<br />
+              Haft så många chanser de dags åh börja sänka dom<br />
+              Lossa ankaret du vet jag är här för åh stanna<br />
+              Men borde kanske skänka nåt mer än bara tankar<br />
+              Tänt en lampa det länge ba vart svart här men<br />
+              Tänkt att jag får tampas med det när jag blir gammal<br />
+              Men jag kan toucha folks hjärta med min cha cha<br />
+              Precis som med min cha cha kan vi fortsätta dansa<br />
+              -
+            </p>
+            <p>
+              Noll nollor (noll-noll)<br />
+              Vi börjar varje ny dag med åh bumpa Toto<br />
+              Det bruka få våra tankar åka långt bort<br />
+              Till nånstans där det är nice emellan oss två<br />
+              Vi kan hälla upp drinkar åh ba samlas runt en låt<br />
+              Vi kan ha en konvo åh ba landa i nått gott åh<br />
+              Vi kan ta speedboat för åh köra till en ponton<br />
+              Ja har tänkt på allt men tänk om det inte är vår lott då?<br />
+              Att det måste finnas nåt för oss där ut också<br />
+              Vi kan börja med yoga jag har hört det ska va fint<br />
+              Vi kan titta på åka nånstans till en utopi<br />
+              Men jag känner mig lo-fi varje gång det är högtid
+            </p>
+            <p class="indent">
+              Baby din kontakt den gör att jag...
+            </p>
+          </div>
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Det dags åh tanka nu åh inte ba tänka<br />
+              Haft så många chanser de dags åh börja sänka dom<br />
+              Lossa ankaret du vet jag är här för åh stanna<br />
+              Men borde kanske skänka nåt mer än bara tankar<br />
+              Tänt en lampa det länge ba vart svart här men<br />
+              Tänkt att jag får tampas med det när jag blir gammal<br />
+              Men jag kan toucha folks hjärta med min cha cha<br />
+              Precis som med min cha cha kan vi fortsätta dansa
+            </p>
+          </div>
+          <div>
+            <p class="indent quote">
+              "If you feel that you are an isolated person in time and space. There is no need to obey any guidance except your own impulses. But if you see that your ego is not the real you. Then your "Self" extends without limit through out all of nature. Then you can afford to act in ways that that are altruistic, unselfish and empathetic."
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="sheet-row" id="bubbla">
+        <div class="sheet-aside">
+          <div class="sheet-title"><h2>05 BUBBLA (Featuring Gonza-Ra)</h2></div>
+          <div class="sheet-about">
+            <p>
+              Skriven av Erik “Fricky” Friman &amp; Josef "Gonza-Ra" Nilsson<br />
+              Producerad av Erik “Fricky” Friman<br />
+              Co-producerad av Alexander “Academics” Juneblad
+            </p>
+            <p>
+              Recorded Dec 2016, Cuba + Feb 2017 T-post, UÅ + Jan 2018, Hemavan Högfjällshotell Rum 420
+            </p>
+          </div>
+        </div>
+        <div class="sheet-body">
+          <div>
+            <h3>Gonza-RA (Chorus)</h3>
+            <p class="indent">
+              Vet de kunn bli svårt men låt mig gö' ett försök<br />
+              Räknat alla timmar börj' på känn mig helt körd<br />
+              Kastats in i leken spelar tills det för sent<br />
+              Dom nå mig på ventrilon där vi hörs men int' ses<br />
+              Har fastnat i min bubbla men jag bryr mig ingenting<br />
+              Varit så så länge enda som jag känn' till<br />
+              Har fastnat i min bubbla men jag bryr mig ingenting<br />
+              Väntat tok' för länge känns som allting står still
+            </p>
+          </div>
+          <div>
+            <h3>Fricky</h3>
+            <p>
+              (Yeaaah)<br />
+              Jag har tappat vem jag va, jag har sett mig i nån annan<br />
+              Jag har tagit allt jag har, åh jag har gett det till nån annan<br />
+              Haft svårt å se mig själv, sjunger av mig som jag Maggio<br />
+              Skriver Hitsen på el Pation, jag borde ha min egen banjo<br />
+              Borde kallas Fricky Martin, jag har rösten av en gud ju<br />
+              Jag borde lära mig nå språk nu, så att hela världen kan få gåshud<br />
+              Varje låt man snickra på nu, det ba rinner massa sås ur<br />
+              Ingen kommer komma nära, alla vet att jag är långt ut<br />
+              Jag borde sett det på den väg jag tog<br />
+              Jag har varit där men inte nära nog<br />
+              Det har hängt i luften som en Ally-oop (ah-yeah Ally)<br />
+              Den här bubblan den är min, jag har blockat med en grind<br />
+              Åh här får ingen komma in (mm-yeah)
+            </p>
+            <p class="indent">
+              Ingen kunn trott att jag sku bli den som jag blev<br />
+              Men när Fricky var ett barn, han var på sitt egna ben<br />
+              Ingen såg det då men nu dom alla vet<br />
+              Jag vart uppe i min bubbla åh kan inte ta mig ner
+            </p>
+          </div>
+          <div>
+            <h3>Gonza-RA (Chorus)</h3>
+            <p class="indent">
+              Vet de kunn bli svårt men låt mig gö' ett försök<br />
+              Räknat alla timmar börj' på känn mig helt körd<br />
+              Kastats in i leken spelar tills det för sent<br />
+              Dom nå mig på ventrilon där vi hörs men int' ses<br />
+              Har fastnat i min bubbla men jag bryr mig ingenting<br />
+              Varit så så länge enda som jag känn' till<br />
+              Har fastnat i min bubbla men jag bryr mig ingenting<br />
+              Väntat tok' för länge känns som allting står still
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="sheet-photo">
+        <picture>
+          <source type="image/avif" srcset="/images/album/side-b-1200.avif 1200w, /images/album/side-b-1800.avif 1800w, /images/album/side-b-2400.avif 2400w" sizes="(min-width: 1920px) 2142px, (min-width: 1024px) max(100vw, 1606px), (min-width: 768px) 1071px, 893px" />
+          <img class="photo photo-full" src="/images/album/side-b-1800.jpg" width="1800" height="1008" alt="Fricky in the forest with his back to the camera" loading="lazy" />
+        </picture>
+      </section>
+      <section class="sheet-row" id="karpt2">
+        <div class="sheet-aside">
+          <div class="sheet-title"><h2>06 KÄR PT. 2</h2></div>
+          <div class="sheet-about">
+            <p>
+              Skriven av Erik “Fricky” Friman<br />
+              Producerad av Erik “Fricky” Friman &amp; Alexander “Academics” Juneblad
+            </p>
+            <p>
+              Recorded Aug 2017, Bryggargatan 26
+            </p>
+          </div>
+        </div>
+        <div class="sheet-body">
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Allting jag tänker på,<br />
+              Vare sig det är om oss, eller en låt<br />
+              Har det med dig åh-göra, åh-göra<br />
+              Det har med dig åh-göra, åh-göra (Ååh Yäh)<br />
+              Allting vare tänker på,<br />
+              Vare sig det är en bil eller båt<br />
+              Har det med dig å åh-göra, åh-göra<br />
+              Det har med dig å åh-göra, åh-göra (Ååh Yäh)
+            </p>
+          </div>
+          <div>
+            <p>
+              Jag har svar, men vet nog inte varför<br />
+              Det en utmaning åh tänka på nå vanligt<br />
+              När jag är där är du i ett annat stadie<br />
+              Du går din väg fast vi ifrån samma stad (ye)<br />
+              Jag har moments då jag tänker och funderar<br />
+              Känner saker hur dom börjar cirkulera<br />
+              Det finns inte mycket av mig som fungerar<br />
+              Om jag inte skulle ha dig inkluderad
+            </p>
+          </div>
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Allting jag tänker på,<br />
+              Vare sig det är om oss, eller en låt<br />
+              Har det med dig åh-göra, åh-göra<br />
+              Det har med dig åh-göra, åh-göra (Ååh Yäh)<br />
+              Allting vare tänker på,<br />
+              Vare sig det är en bil eller båt<br />
+              Har det med dig å åh-göra, åh-göra<br />
+              Det har med dig å åh-göra, åh-göra (Ååh Yäh)
+            </p>
+          </div>
+          <div>
+            <p>
+              För mig själv, utme livet<br />
+              Nu jag släpper skiver, nu jag dricker viner<br />
+              Tror att allt är lugnt men tar inget är för givet<br />
+              Tror jag äter sunt, men ändå är jag skitfet<br />
+              Ba homofober som kan hata på mig<br />
+              Flavan den foreign åh dom kan inte nå mig<br />
+              Men när det kommer till oss två så är det svårt yeah<br />
+              Finns inget annat som är värt å tänka på än dig<br />
+              När du int är här känner jag mig lonely<br />
+              Många saker uppe i mitt huvet som en lunatic<br />
+              Om du varit kär ja då måste du förstå mig<br />
+              Annars är svårt se hur en kan bli till två,
+            </p>
+          </div>
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Allting jag tänker på,<br />
+              Vare sig det är om oss, eller en låt<br />
+              Har det med dig åh-göra, åh-göra<br />
+              Det har med dig åh-göra, åh-göra (Ååh Yäh)<br />
+              Allting vare tänker på,<br />
+              Vare sig det är en bil eller båt<br />
+              Har det med dig å åh-göra, åh-göra
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="sheet-row" id="svart">
+        <div class="sheet-aside">
+          <div class="sheet-title"><h2>07 SVÅRT</h2></div>
+          <div class="sheet-about">
+            <p>
+              Skriven av Erik “Fricky” Friman<br />
+              Producerad av Erik “Fricky” Friman &amp; Alexander “Academics” Juneblad
+            </p>
+            <p>
+              Recorded Aug 2019, Helgö “lill-stugan”
+            </p>
+          </div>
+        </div>
+        <div class="sheet-body">
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Baby det som är svårt nu<br />
+              Det kommer aldrig kunna va så enkelt<br />
+              Baby det som är svårt nu<br />
+              Det har ändå alltid varit tänkt yä<br />
+              Men tiden går åt nu, den går åt nu, går åt nu (yäh)<br />
+              Åh tiden går åt nu, den går åt nu, går åt nu (yäh)
+            </p>
+          </div>
+          <div>
+            <p>
+              Varje morgon går upp med dig<br />
+              Säger ”hej" till vår chiquitita Bambina<br />
+              Andas in luft åh jag tackar gud<br />
+              Även om jag int valt nån sida<br />
+              Här kan jag va hela dan<br />
+              För dom enda som hör av sig vill ha nått av mig<br />
+              Det som är ballin' med jag<br />
+              Är att jag ändå alltid kommer tillbaka stronger<br />
+              Om jag har nått viktigt nu<br />
+              Säger nej innan någon ens nått min lina<br />
+              Borde va driftig nu då jag ser att dom vill åt mig som en cantina.<br />
+              Det har nog aldrig slått mig då<br />
+              Men nu ser att jag vann på ett Lotto.<br />
+              Dom brukade kalla oss nollor då<br />
+              Nu har jag 6 nollor på konto.
+            </p>
+            <p class="indent">
+              När jag är på en show,<br />
+              Du har aldrig sett mig i Poncho<br />
+              När du hör Åskmoln<br />
+              Känn dig inte rädd för nått sånt då<br />
+              När jag är långt bort,<br />
+              Då ja är beredd för ett long call.<br />
+              Du vill ha en convo, du vill ha en ny nivå...
+            </p>
+            <p>
+              -
+            </p>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Baby det som är svårt nu<br />
+              Det kommer aldrig kunna va så enkelt<br />
+              Baby det som är svårt nu<br />
+              Det har ändå alltid varit tänkt yä<br />
+              Men tiden går åt nu, den går åt nu, går åt nu (yäh)<br />
+              Åh tiden går åt nu, den går åt nu, går åt nu (yäh)
+            </p>
+            <p>
+              -<br />
+              Jag har varit i connect med ett hav<br />
+              Åh ibland har jag gömt mig som i ett skal<br />
+              Och all intellekt som jag har<br />
+              har jag bränt på att bygga upp fler murar<br />
+              Det har nog aldrig slått mig då<br />
+              Men nu ja vet ja vann på ett lotto.<br />
+              Ser ingen annan som oss två<br />
+              Som om vi fått allt rätt på en kombo
+            </p>
+          </div>
+          <div>
+            <p class="indent">
+              När jag är på en show,<br />
+              Du har aldrig sett mig i Poncho<br />
+              När du hör Åskmoln<br />
+              Känn dig inte rädd för nått sånt då<br />
+              När jag är långt bort,<br />
+              Då ja är beredd för ett long call.<br />
+              Du vill ha en convo, du vill ha en ny nivå...
+            </p>
+          </div>
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Baby kom ut nu, jag vill ha solsken i mitt face (yeah)<br />
+              Baby de som är svårt nu<br />
+              Det kommer aldrig kunna va så enkelt<br />
+              Men tiden går åt nu, den går åt nu, går åt nu (yäh)<br />
+              Åh tiden går åt nu, den går åt nu, går åt nu (yäh)
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="sheet-row" id="fricktion">
+        <div class="sheet-aside">
+          <div class="sheet-title"><h2>08 FRICKTION</h2></div>
+          <div class="sheet-about">
+            <p>
+              Skriven av Erik “Fricky” Friman<br />
+              Producerad av Hannes "Tipsy" Lidén<br />
+              Co-producerad av Bezzem "Broke" Bedziri
+            </p>
+            <p>
+              Recorded Jul 2019, Helgö
+            </p>
+          </div>
+        </div>
+        <div class="sheet-body">
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Remember dom att sa att jag ba va dålig (dårlig)<br />
+              Nu säger din girl att jag gjort hon horny (horny)<br />
+              Minns I min mind hur jag känt mig fånig<br />
+              Nu rör ja mig tight, nu jag gör nåt exotiskt<br />
+              De inte mitt fel (yä)<br />
+              Att jag är på plats som du inte är<br />
+              De inte mitt fel<br />
+              Att pengar gå in när jag vill det<br />
+              De inte mitt fel (wah)<br />
+              Att jag är på plats som du inte är<br />
+              De inte mitt fel (nä)<br />
+              Att pengar gå in när jag vill det
+            </p>
+          </div>
+          <div>
+            <p>
+              Från start, har suttit på en skeem<br />
+              Åh tror det vart bra för mitt intellekt<br />
+              Sägs att man gått åh blitt bäst<br />
+              Men jag int ens klar me mitt intro yet<br />
+              Har vart gone, borta 4 a while<br />
+              Jag åh min wife vi har skapat life<br />
+              Folk fick chans åh Intercept<br />
+              Men ingen tog den dom ba hängde läpp<br />
+              Om jag kunde fått cash utan fame jag skulle tatt chansen<br />
+              Om jag hade vart här utan dig jag hade inte klart mig<br />
+              Dom vill veta hur de tär på mig att inte ha nått kontrakt än<br />
+              Men ingen fråga mina guys back home<br />
+              Hur dom överlevt natten
+            </p>
+          </div>
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Remember dom att sa att jag ba va dålig (dårlig)<br />
+              Nu säger din girl att jag gjort hon horny (horny)<br />
+              Minns I min mind hur jag känt mig fånig<br />
+              Nu rör ja mig tight, nu jag gör nåt exotiskt<br />
+              De inte mitt fel (yä)<br />
+              Att jag är på plats som du inte är<br />
+              De inte mitt fel<br />
+              Att pengar gå in när jag vill det<br />
+              De inte mitt fel (wah)<br />
+              Att jag är på plats som du inte är<br />
+              De inte mitt fel (nä)<br />
+              Att pengar gå in när jag vill det
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="sheet-row" id="peaceretreat">
+        <div class="sheet-aside">
+          <div class="sheet-title"><h2>09 PEACE RETREAT (ICEMAN)</h2></div>
+          <div class="sheet-about">
+            <p>
+              Skriven av Erik “Fricky” Friman<br />
+              Producerad av Isak Von Haartman &amp; Frans "iosef" Walfridsson<br />
+              Gitarr av Joel Kiviaho
+            </p>
+            <p>
+              Recorded Nov 2020, Earth
+            </p>
+          </div>
+        </div>
+        <div class="sheet-body">
+          <div>
+            <p>
+              "I guess he... he has some kind of idea in his head y'know<br />
+              That I... I will by... by doing... what I'm doing<br />
+              Learn for myself how to live, and that's what he want's me to do anyway<br />
+              So, if you know, he... he can't understand why I am<br />
+              The way I am and he very much want's me to be... that way<br />
+              Because he knows that's the only thing for me"<br />
+              - "He's done his trip since he was 4 years old"<br />
+              "I don't know like, I used to be into drugs"
+            </p>
+          </div>
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Vet du nån annan som gjort det som oss<br />
+              Letat en guide jag känner mig lost,<br />
+              Alltid vart rädd för åh drömma för smått,<br />
+              Tänk på homiesar som har gått bort,<br />
+              På alla stjärnor som fallit från norr,<br />
+              Det inte lätt, nä vägen är lång,<br />
+              Mannen vi tog den här toppen ändå.
+            </p>
+          </div>
+          <div>
+            <p>
+              Ohoj oj oj oj, Känn på den...<br />
+              Nu jag tillbaka i min memory lane<br />
+              Har inget åh dölja som Maybelline<br />
+              Tänker på saker som jag har förträngt<br />
+              Som har nått åh göra med vem man bli<br />
+              Mmm, se mig på scen åh sånt<br />
+              Jag vill aldrig ner de som Ketamin<br />
+              Säg vad är fel på folk<br />
+              När jag är på topp, då alla jag känn mår skit<br />
+              Började livet i moll<br />
+              Nu jag kan leva på melodin<br />
+              Jag har börjat hittat min form<br />
+              Många som trodde jag nått min peak<br />
+              Bli aldrig nöjd, åh dom kallar det greed<br />
+              Har bara wins i mina arkiv<br />
+              Hatarna tror jag har vart på retreat<br />
+              Jag inte mätt, jag är inte pleased (nä)<br />
+              Så mycket skit som skett<br />
+              Får inte ut det i terapin<br />
+              Jag skriver om allt ja sett<br />
+              Vet ingen annan som gjort det som vi
+            </p>
+          </div>
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Finns ingen annan som gjort det som oss<br />
+              Känner mig blessed, känner mig lost<br />
+              Alltid vart rädd åh drömma för smått<br />
+              Tänk på många homiesar som har gått bort<br />
+              På alla stjärnor ha fallit från norr<br />
+              De inte lätt, nä vägen är lång<br />
+              Mannen vi tog den här toppen me våld
+            </p>
+          </div>
+          <div>
+            <p>
+              Varje ny dag, ny plats, ny stad om he int är prärien<br />
+              Hela mitt lag får plats, mitt plan har lyft till sfär igen<br />
+              Ja vill ha mer kontakt, mer el, mer höjd på spänningen<br />
+              När dom vill ge kontrakt, då jag säg gå hit sen vänd igen<br />
+              Bye bye till alla bad bad vibes, jag har sökt min Zen igen<br />
+              Tatt mig ner från en Skylines nu jag gått upp på bergen<br />
+              Min drip den är tie dye, när dom fått se Norrlänningen<br />
+              Gått ner för en lie lie, nu jag vet mer om sanningen
+            </p>
+          </div>
+          <div>
+            <h3>Chorus</h3>
+            <p class="indent">
+              Vet du nån annan som gjort det som oss<br />
+              Letat en guide jag känner mig lost<br />
+              Alltid vart rädd åh drömma för smått<br />
+              Tänk på homiesar som har gått bort<br />
+              På alla stjärnor ha fallit från norr<br />
+              De inte lätt, nä vägen är lång<br />
+              Mannen vi tog den här toppen ändå.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="sheet-row" id="speciellt">
+        <div class="sheet-aside">
+          <div class="sheet-title"><h2>10 SPECIELLT (Featuring CLEO)</h2></div>
+          <div class="sheet-about">
+            <p>
+              Skriven av Erik "Fricky" Friman &amp; Nathalie "Cleo" Missaoui<br />
+              Producerad av Erik "Fricky" Friman &amp; Alexander "Academics" Juneblad
+            </p>
+            <p>
+              Recorded Jan 2020 &amp; Apr 2020, Helgö
+            </p>
+          </div>
+        </div>
+        <div class="sheet-body">
+          <div>
+            <h3>Fricky</h3>
+            <p>
+              Nånting nånting speciellt med dig (yeah)<br />
+              Är det nånting speciellt du pray för?<br />
+              Om de nåt ja kan va hjälp me säg till mig,<br />
+              Då jag kommer som en aid.<br />
+              Då du kom, det fanns ingen återvändo,<br />
+              Livet sa det time för mig åh vänd om,<br />
+              Drömmar skulle ta mig genom eld,<br />
+              Åh jag fatta först nu att de var du.<br />
+              De jag säger låter som nått ur en memoir,<br />
+              När tiden runnit ut vad har jag lämnat kvar,<br />
+              Sägs att det jag gjort det var sensation.<br />
+              Tror jag måste jobba på relations.<br />
+              Men dom säger jag är special. (yä)<br />
+              Svårt åh lämna all attention (yä)<br />
+              Men ingen kom för mig, dom ba kom för mer<br />
+              Ingen konst för mig....
+            </p>
+          </div>
+          <div>
+            <h3>Cleo</h3>
+            <p>
+              Jag hade svårt att se ett efteråt<br />
+              Så för mig det var ba ångest och för det förlåt<br />
+              Jag såg du ville ge mig ljus och ge mig hopp<br />
+              Men kraften dog även fast det var för oss<br />
+              Jag vägra tappa fokus fast jag kände mig helt (fucked up)<br />
+              Lät det stiga långt som fan okej okej jag vet<br />
+              Jag hade allt jag önska mig och lite till på det<br />
+              Men kändes som det mörkna även när jag ville se<br />
+              Det kalla gör ett kaos i mitt liv det ingen lek<br />
+              Läser samma bok försöker lära av profet<br />
+              Men inge profetia var ens nära det som blev<br />
+              Så låt dom skriva böcker om dom liven som jag levt<br />
+              Fast i en storm men för henne<br />
+              Ingen noja kvar, det för henne<br />
+              Kraft och min sorg det för henne<br />
+              Ingen vånda kvar jag gör allting för henne<br />
+              Jag vägra tappa fokus fast jag kände mig helt (fucked up)<br />
+              Lät det stiga långt som fan okej okej jag vet<br />
+              Lätt åh tro det över sen när solen går upp<br />
+              Vägen blev så vacker när du kom, så det lugnt<br />
+              Vägen blev så vacker,<br />
+              För evigt är jag din<br />
+              Vägen blev så vacker,<br />
+              (Är det nånting speciellt)
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="sheet-row" id="credits" lang="en">
+        <div class="sheet-aside">
+          <div class="sheet-title"><h2>WITH A LOT OF HELP FROM</h2></div>
+        </div>
+        <dl class="sheet-body">
+          <div>
+            <dt>Alexander “Academics” Juneblad</dt>
+            <dd>Productions, Arrangements, Instruments, guidance and friendship</dd>
+          </div>
+          <div>
+            <dt>Gustav Brunn (All In Audio)</dt>
+            <dd>Mixing &amp; Mastering, Engineering, Guidance</dd>
+          </div>
+          <div>
+            <dt>Nils “Nisj” Svennem Lundberg</dt>
+            <dd>Production, Guidance and support</dd>
+          </div>
+          <div>
+            <dt>isak Von Haartman</dt>
+            <dd>Productions, Beatmaking and provider</dd>
+          </div>
+          <div>
+            <dt>Joel Kiviaho</dt>
+            <dd>Guitar, Bass, Support in the most critical phase</dd>
+          </div>
+          <div>
+            <dt>Simon Lundgren</dt>
+            <dd>Mixing and support and honesty</dd>
+          </div>
+          <div>
+            <dt>Hannes &amp; Bessem</dt>
+            <dd>Production, Engineering and sacrifices</dd>
+          </div>
+          <div>
+            <dt>Tobias “Tobba RS6” Sedlacek</dt>
+            <dd>Manager, Title-Inventor of “Fricktion”, Major Support and partner</dd>
+          </div>
+          <div>
+            <dt>Erik “Esso P” Pousette</dt>
+            <dd>Photographer, Artwork and video, Big reason for me reaching the Eurovision</dd>
+          </div>
+          <div>
+            <dt>Nathalie “Cleo” Missaoui</dt>
+            <dd>Coordinator, Endless support and my biggest inspiration</dd>
+          </div>
+          <div>
+            <dt>Erik “Erk” Hörstedt</dt>
+            <dd>Big boss, Suit-crusher and the best label guy</dd>
+          </div>
+          <div>
+            <dt>Johannes Sundelin (Jubel)</dt>
+            <dd>PR and Support</dd>
+          </div>
+          <div>
+            <dt>Daniel Bzdusek (Luger)</dt>
+            <dd>Bookings and loyalty</dd>
+          </div>
+        </dl>
+      </section>
+      <section class="sheet-photo">
+        <picture>
+          <source type="image/avif" srcset="/images/album/fricktion-tree-1200.avif 1200w, /images/album/fricktion-tree-1800.avif 1800w, /images/album/fricktion-tree-2400.avif 2400w" sizes="(min-width: 1920px) 2142px, (min-width: 1024px) max(100vw, 1606px), (min-width: 768px) 1071px, 893px" />
+          <img class="photo photo-full" src="/images/album/fricktion-tree-1800.jpg" width="1800" height="1008" alt="A person walking past a large bare tree in a green field" loading="lazy" />
+        </picture>
       </section>
     </main>
+    <footer>
+      <img class="logo" src="/images/fricktion-logo-black.svg" width="1216" height="220" alt="" loading="lazy" />
+    </footer>
   </body>
 </html>
