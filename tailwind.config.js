@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ["./**/*.{html,js}"],
+  content: ["./*.html"],
   theme: {
     colors: {
       sun: "#E3A924",
@@ -8,9 +8,11 @@ module.exports = {
       stone: "#140F08",
       snow: "#F7F7DF",
       earth: "#261804",
+      paper: "#F8F7DF",
     },
     fontFamily: {
       sans: ["helvetica"],
+      sheet: ["Fraunces", "Georgia", "serif"],
     },
     extend: {
       keyframes: {

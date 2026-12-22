@@ -39,3 +39,177 @@
   .header  {
   }
 }
+
+/* Album sheet (index.html)
+   Fraunces is a free (OFL) stand-in for Verona, the font in the Figma design. */
+@font-face {
+  font-family: "Fraunces";
+  src: url("/fonts/fraunces-latin-full-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@layer components {
+  .sheet {
+    --gap: 16px;
+    --indent: 32px;
+    --photo-intro: 500px;
+    --photo-full: 500px;
+    padding: var(--gap);
+    background: theme("colors.paper");
+    color: #000;
+    font: 500 16px/20px theme("fontFamily.sheet");
+    font-variation-settings: "SOFT" 100, "WONK" 1;
+  }
+  .sheet h1,
+  .sheet h2,
+  .sheet h3 {
+    font: inherit;
+  }
+  .sheet h2,
+  .sheet h3,
+  .sheet dt,
+  .sheet .preface {
+    font-weight: 700;
+  }
+  .sheet h3,
+  .sheet dt {
+    text-transform: uppercase;
+  }
+  .sheet dd,
+  .sheet .indent {
+    padding-left: var(--indent);
+  }
+  .sheet .quote {
+    max-width: calc(var(--indent) * 11);
+  }
+  .sheet .logo {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .sheet header {
+    padding-bottom: var(--gap);
+  }
+  .sheet footer {
+    border-top: 2px solid;
+    padding-top: var(--gap);
+  }
+
+  .sheet-row,
+  .sheet-photo {
+    border-top: 2px solid;
+    padding-block: var(--gap);
+  }
+  .sheet-row,
+  .sheet-aside,
+  .sheet-about,
+  .sheet-body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+  }
+  .sheet-intro .sheet-aside {
+    gap: 64px;
+    border-bottom: 2px solid;
+    padding-bottom: var(--gap);
+  }
+
+  .producer {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .producer-role {
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  .producer-name {
+    padding-left: var(--indent);
+  }
+
+  .photo {
+    display: block;
+    width: 100%;
+    max-width: none;
+    object-fit: cover;
+    border: 2px solid theme("colors.sun");
+  }
+  .photo-intro {
+    height: var(--photo-intro);
+  }
+  .photo-full {
+    height: var(--photo-full);
+  }
+
+  @screen md {
+    .sheet {
+      --gap: 24px;
+      --indent: 48px;
+      --photo-intro: 552px;
+      --photo-full: 600px;
+      font-size: 18px;
+      line-height: 22px;
+    }
+    .sheet-row {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+    .sheet-aside,
+    .sheet-intro .sheet-aside {
+      grid-column: span 4;
+      gap: var(--gap);
+      border-bottom: 0;
+      border-right: 2px solid;
+      padding: 0 var(--gap) 0 0;
+    }
+    .sheet-body,
+    .sheet-row > picture {
+      grid-column: span 8;
+    }
+    .sheet-title {
+      flex: 1;
+    }
+    .sheet-title h2 {
+      position: sticky;
+      top: var(--gap);
+    }
+    .sheet-intro .sheet-aside {
+      justify-content: space-between;
+    }
+    .producer {
+      flex-direction: column;
+    }
+    .producer-name {
+      padding-left: 0;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .producer-role {
+      padding-left: var(--indent);
+      font-weight: 500;
+      text-transform: none;
+    }
+  }
+
+  @screen lg {
+    .sheet {
+      --gap: 32px;
+      --indent: 64px;
+      --photo-intro: 836px;
+      --photo-full: 900px;
+      font-size: 22px;
+      line-height: 28px;
+    }
+  }
+
+  @screen 2xl {
+    .sheet {
+      --gap: 40px;
+      --indent: 80px;
+      --photo-intro: 1120px;
+      --photo-full: 1200px;
+      font-size: 26px;
+      line-height: 32px;
+    }
+  }
+}
