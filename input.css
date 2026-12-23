@@ -2,44 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer components {
-  .primary-btn {
-  }
-}
-
-@layer utilities {
-  h1 {
-    font-family: Helvetica, sans-serif;
-    font-size: 200px;
-    line-height: normal;
-    font-weight: 300;
-    font-style: italic;
-  }
-  h2 {
-    font-family: Helvetica, sans-serif;
-    font-size: 160px;
-    line-height: normal;
-    font-weight: 300;
-    font-style: italic;
-  }
-  h3 {
-    font-family: Helvetica, sans-serif;
-    font-size: 120px;
-    line-height: normal;
-    font-weight: 300;
-    font-style: italic;
-  }
-  h4 {
-    font-family: Helvetica, sans-serif;
-    font-size: 60px;
-    line-height: normal;
-    font-weight: 300;
-    font-style: italic;
-  }
-  .header  {
-  }
-}
-
 /* Album sheet (index.html)
    Fraunces is a free (OFL) stand-in for Verona, the font in the Figma design. */
 @font-face {
